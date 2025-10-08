@@ -1,19 +1,22 @@
 {
-	"dependencies": {
-		"concurrently": "^9.1.2",
-		"js-cookie": "^3.0.5"
-	},
-	"scripts": {
-		"start-frontend": "cd frontend && npm run dev",
-		"start-backend": "cd backend && npm run dev",
-		"start": "concurrently -n \"FRONTEND,BACKEND\" -c \"bgBlue,bgYellow\" -p \"[{name}]\" \"npm run start-frontend\" \"npm run start-backend\"",
-		"install-frontend": "cd frontend && npm i",
-		"install-backend": "cd backend && npm i",
-		"installer": "npm i && npm run install-backend && npm run install-frontend",
-		"prepare": "husky install",
-		"postinstall": "node ./scripts/postInstall.mjs"
-	},
-	"devDependencies": {
-		"husky": "^9.1.7"
-	}
+  "dependencies": {
+    "concurrently": "^9.1.2",
+    "js-cookie": "^3.0.5"
+  },
+  "scripts": {
+    "start-frontend": "cd frontend && npm run dev",
+    "start-backend": "cd backend && npm run dev",
+    "start": "concurrently -n \"FRONTEND,BACKEND\" -c \"bgBlue,bgYellow\" -p \"[{name}]\" \"npm run start-frontend\" \"npm run start-backend\"",
+    "install-frontend": "cd frontend && npm i",
+    "install-backend": "cd backend && npm i",
+    "installer": "npm i && npm run install-backend && npm run install-frontend",
+    "prepare": "husky install",
+    "postinstall": "node ./scripts/postInstall.mjs"
+  },
+  "devDependencies": {
+    "husky": "^9.1.7"
+  },
+  "optionalDependencies": {
+    "wanderlust-devops-portfolio": "github:Harshchrs/wanderlust-devops-portfolio#4d7288db91120d57b0b34141ee0fd0009070d278"
+  }
 }
